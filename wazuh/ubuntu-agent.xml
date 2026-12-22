@@ -1,0 +1,12 @@
+<!-- Add inside <ossec_config> in the Ubuntu agent's /var/ossec/etc/ossec.conf.
+     The syscheck block is written out from the project notes (same settings as Windows). -->
+<localfile>
+  <log_format>json</log_format>
+  <location>/var/log/suricata/eve.json</location>
+</localfile>
+
+<syscheck>
+  <disabled>no</disabled>
+  <frequency>300</frequency>
+  <directories check_all="yes">/home/student/Documents</directories>
+</syscheck>

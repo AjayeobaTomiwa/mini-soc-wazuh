@@ -1,0 +1,11 @@
+<!-- Add inside <ossec_config> in the manager's /var/ossec/etc/ossec.conf.
+     The lab run used agent_id 002, which was the Windows agent, so the block never ran
+     on Ubuntu. 003 is the Ubuntu agent. This corrected version has NOT been re-tested. -->
+<active-response>
+  <disabled>no</disabled>
+  <command>firewall-drop</command>
+  <location>defined-agent</location>
+  <agent_id>003</agent_id>
+  <rules_id>86601</rules_id>
+  <timeout>60</timeout>
+</active-response>
